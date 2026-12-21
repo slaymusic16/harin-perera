@@ -3,8 +3,150 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#000">
 <title>Harin Perera: The King of Rajagiriya</title>
-<link rel="stylesheet" href="style.css">
-<body>
+<style>@font-face{font-family:Royal;src:url(royal.ttf)}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{background:black;color:#fff7e9;margin:0;font:16px system-ui,sans-serif;--gold:#e8c58b}
+a,button{color:inherit;text-decoration:none;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button{background:none;border:0;padding:0}
+:focus-visible{outline:2px solid gold;outline-offset:4px}
+#home{min-height:100svh;display:flex;align-items:center;justify-content:center;flex-direction:column;padding:25px 0 6svh}
+.seal{position:relative;width:min(45svh,81vw,470px);aspect-ratio:1}
+.seal img{position:absolute;width:65.5%;inset:17.25%;border-radius:50%;transform:scale(1.36);clip-path:circle(36.7%);filter:saturate(.82)}
+.seal svg{position:absolute;inset:0}
+h1,h2{font:normal clamp(48px,6vw,84px)/1 Royal,Georgia,serif;margin:0;text-align:center;letter-spacing:-.045em}
+#home h1{font-size:min(13svh,16.6vw,148px)}
+.sr{position:absolute;clip-path:inset(100%)}
+.sub,small{display:flex;justify-content:center;align-items:center;gap:1.5em;text-transform:uppercase;font:500 min(1.68svh,2.75vw,17px)/1.5 system-ui;letter-spacing:.31em;color:var(--gold);margin-top:1.35em}
+.sub:before,.sub:after{content:"";width:min(7vw,86px);height:1px;background:linear-gradient(90deg,transparent,#d8af68)}
+.sub:after{transform:rotate(180deg)}
+.glass{border-radius:99px;background:linear-gradient(165deg,#ffffff24,transparent 50%,#ffffff10),#151311a8;backdrop-filter:blur(22px) saturate(160%);border:1px solid #ffffff42;box-shadow:inset 0 1px 1px #ffffff40,inset 0 -2px 5px #ffffff0d,0 8px 26px #0004}
+.hail{display:flex;align-items:center;gap:25px;padding:0 32px;height:clamp(51px,7.3svh,66px);margin-top:6svh;color:#ffebc5;font-size:18px;font-weight:500;border-color:#d5b57c94;background:linear-gradient(165deg,#564936,#191611 54%,#372b1d);box-shadow:inset 0 1px 2px #fff9,inset 0 -2px 6px #ffdb9226,0 5px 38px #efb45218;transition:.45s cubic-bezier(.2,.85,.3,1.6)}
+.hail:hover{transform:scale(1.05);filter:brightness(1.3)}
+.hail:active,button:active{transform:scale(.94)}
+#inside{max-width:1160px;margin:auto;padding:0 5%}
+header,header>a,nav{display:flex;align-items:center}
+header{justify-content:space-between;padding:22px 0 16px;position:sticky;top:0;z-index:2;background:linear-gradient(black,transparent)}
+header>a{gap:12px;font:26px Royal}
+header img{width:45px;border-radius:50%;border:1px solid var(--gold)}
+nav{padding:4px;position:relative}
+nav a{width:88px;text-align:center;font-size:14px;padding:11px 0}
+small{margin:40px 0 14px;font-size:12px}
+.map,#grid{margin:46px 0}
+.map{position:relative;height:clamp(245px,33vh,365px);border-radius:26px;overflow:hidden;background:#211e19}
+iframe{width:100%;height:100%;border:0;filter:invert(.91) hue-rotate(170deg) saturate(.45)}
+.map a{position:absolute;bottom:26px;left:16px;padding:12px 18px;font-size:14px;background-color:#090909dc}
+article{display:grid;grid-template-columns:2fr 3fr;align-items:center;gap:6%;margin:65px 0}
+article img{width:100%;border-radius:25px}
+h2{text-align:left;font-size:56px}
+p{color:#ccc6bd;line-height:1.65}
+article a,em{color:var(--gold)}
+footer{text-align:center;color:#aaa;font-size:14px;padding:32px;border-top:1px solid #ffffff21}
+#gallery h1{font-size:clamp(36px,5vw,72px)}
+em{font-size:.79em}
+#grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+#grid button{overflow:hidden;border-radius:18px;aspect-ratio:1;background:#191816;transition:.3s}
+#grid img{width:100%;height:100%;object-fit:cover;transition:transform .65s}
+#grid button:hover img{transform:scale(1.06)}
+dialog{padding:0;background:#000e;color:white;border:none;width:100%;height:100%;max-width:none;max-height:none;overflow:hidden;touch-action:pinch-zoom}
+dialog[open]{display:grid;place-items:center}
+dialog::backdrop{backdrop-filter:blur(17px)}
+body:has(dialog[open]){overflow:hidden}
+dialog img{width:100%;height:84dvh;object-fit:contain;user-select:none}
+dialog button,output{position:absolute;z-index:1}
+dialog button{width:48px;height:48px;font:32px Arial;right:18px}
+.close{top:16px}.prev{left:18px}output{bottom:24px}
+@media(max-width:700px){article{display:flex;flex-direction:column-reverse;gap:32px}header>a{font-size:19px;gap:6px}header img{width:32px}nav a,nav:before{width:73px}#grid{grid-template-columns:1fr 1fr;gap:9px}.next,.prev{bottom:12px}dialog img{height:78dvh}}
+@media(prefers-reduced-motion:no-preference){
+main,dialog[open]{animation:enter .65s cubic-bezier(.2,.8,.2,1)}
+@keyframes enter{from{opacity:0;transform:translateY(16px) scale(.965)}}
+.seal use[href="#spark"]{animation:shine 3s ease-in-out infinite alternate}
+@keyframes shine{to{opacity:.38}}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+body{isolation:isolate}
+.dust{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:-1}
+.dust i{position:absolute;width:2px;height:2px;border-radius:50%;background:#ffd580;box-shadow:0 0 5px #ffd58088;animation:drift 17s linear infinite;opacity:0}
+@keyframes drift{0%{transform:translate(0,60px)}35%{opacity:.38}75%{opacity:.14}100%{transform:translate(34px,-130px)}}
+.glass{-webkit-backdrop-filter:blur(22px) saturate(165%);transition:transform .4s cubic-bezier(.2,.9,.3,1.4),filter .4s}
+.glass:not(nav):hover{filter:brightness(1.24)}
+.hail{position:relative;overflow:hidden}
+.hail:after,nav i:after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,#fff6,transparent 65%);transform:translateX(-110%);pointer-events:none}
+.hail:hover:after,.hail:focus:after,nav i.flow:after{animation:glint .76s ease-out}
+@keyframes glint{to{transform:translateX(110%)}}
+#inside{padding:0 min(5%,48px)}
+header{z-index:4}
+nav{isolation:isolate;background-color:#11100ec9;max-width:100%}
+nav a{position:relative;width:auto;padding:13px clamp(11px,1.6vw,25px);font-size:14px;color:#ddd;white-space:nowrap}
+nav a[aria-current]{color:#ffebbe}
+nav i{position:absolute;z-index:-1;left:0;top:4px;bottom:4px;border-radius:48px;overflow:hidden;pointer-events:none;background:linear-gradient(158deg,#fff8da45,transparent 58%,#ffdd9433),#e7c07f16;box-shadow:inset 0 1px 2px #fff9,inset 1px -1px 4px #ffedba57,0 4px 15px #0006;transition:transform .53s cubic-bezier(.22,1.25,.36,1),width .48s cubic-bezier(.22,1.2,.36,1)}
+nav i.flow{animation:liquid .5s}
+@keyframes liquid{35%{scale:1.09 .89}68%{scale:.98 1.06}}
+#inside main{min-height:68svh}
+.tools,#chapters{max-width:810px;margin:auto}
+.tools{margin:36px auto 20px;display:flex;align-items:center;justify-content:space-between;color:#c1b9ab;font-size:13px;gap:10px}
+.tools button,#copy,form button,#save{padding:13px 22px;color:#ffe4af;font:500 15px system-ui;white-space:nowrap}
+#chapters{position:relative;padding:4px 0 52px 40px}
+#chapters:before{content:"";position:absolute;left:9px;top:0;bottom:56px;width:1px;background:linear-gradient(#efd394 var(--fill,0%),#fff2 0)}
+.chapter{position:relative;margin-bottom:14px;border-radius:24px;background:linear-gradient(120deg,#ffffff0e,#ffffff04);border:1px solid #ffffff21;transition:.5s}
+.chapter:before{content:"";position:absolute;left:-36px;top:37px;width:9px;height:9px;transform:rotate(45deg);background:#191610;border:1px solid #ac8b59;transition:.45s}
+.chapter.lit:before{background:#ffe4ac;box-shadow:0 0 15px #e5af5e99}
+.chapter:has([aria-expanded=true]){border-color:#c89f6059;background:radial-gradient(ellipse at top left,#49372266,transparent 85%),#0c0b09}
+.chapter button{width:100%;display:grid;grid-template-columns:145px 1fr 32px;align-items:center;padding:24px;text-align:left;gap:10px;font:32px/1.1 Royal,serif;letter-spacing:-.025em}
+.chapter button:active{transform:none}
+.chapter b{font:500 14px system-ui;color:var(--gold);letter-spacing:.035em}
+.chapter button:after{content:"+";font:24px system-ui;text-align:center;color:var(--gold);transition:transform .4s}
+.chapter [aria-expanded=true]:after{transform:rotate(45deg)}
+.fold{display:grid;grid-template-rows:0fr;transition:grid-template-rows .52s cubic-bezier(.25,.85,.3,1),opacity .36s;opacity:0}
+.fold>div{overflow:hidden}
+.fold p{margin:0;padding:0 48px 28px 179px}
+[aria-expanded=true]+.fold{grid-template-rows:1fr;opacity:1}
+.wisdom,#citizen{text-align:center}
+.wisdom{margin:46px auto;max-width:790px;padding:12px 2%}
+.wisdom img{width:112px;border-radius:50%;border:1px solid #e8c58b;padding:5px;box-shadow:0 0 60px #e1b06324}
+blockquote{font:clamp(32px,4vw,53px)/1.12 Royal,serif;letter-spacing:-.03em;margin:30px auto;text-wrap:balance}
+.sign{font:italic 28px Royal;color:var(--gold);margin:22px auto 38px}
+.sign:before,.sign:after{content:"";display:inline-block;width:44px;height:1px;background:#be995ca1;vertical-align:middle;margin:0 14px}
+.note,.wisdom p{font-size:13px;color:#b5afa6;margin:20px auto 42px}
+form{display:flex;gap:10px;justify-content:center;margin:28px auto 36px}
+input{color:white;font:16px system-ui;border-radius:40px;border:1px solid #ffffff42;background:#ffffff0c;padding:15px 24px;width:min(320px,100%)}
+form button{background-color:#60441f77}
+canvas{width:100%;max-width:735px;border-radius:7px;box-shadow:0 0 80px #efbd6517}
+dialog,.stage{touch-action:none;overscroll-behavior:contain}
+.stage{width:100%;height:100%;position:absolute;inset:0;display:grid;place-items:center;overflow:hidden;cursor:grab;-webkit-touch-callout:none;user-select:none}
+.stage img{width:100%;height:calc(100dvh - 156px);pointer-events:none;will-change:transform}
+#save,.zoom,.close{position:absolute;top:max(14px,env(safe-area-inset-top));z-index:2}
+#save{left:16px}.zoom{right:78px}
+output{background:#111b;padding:7px 16px;border-radius:30px;font-size:14px}
+@media(max-width:910px){
+header{flex-direction:column;gap:14px;padding:14px 0;background:linear-gradient(black 24%,transparent)}
+header>a{font-size:22px}header img{width:33px}
+nav{width:100%;max-width:600px;justify-content:space-evenly}
+nav a{flex:auto;padding:13px 2px;font-size:clamp(11px,3vw,14px)}
+small{margin-top:26px}
+}
+@media(max-width:620px){
+nav span{display:none}
+#inside{padding:0 3.2%}
+#inside main{padding:0 2%}
+.chapter button{grid-template-columns:1fr 24px;font-size:27px;padding:19px;gap:6px}
+.chapter button:after{grid-column:2;grid-row:1/3}
+.chapter b{font-size:12px}
+.fold p{padding:0 19px 22px;font-size:15px}
+#chapters{padding-left:23px}
+#chapters:before{left:4px}.chapter:before{left:-25px}
+.tools{font-size:11px}.tools button{font-size:13px;padding:12px 14px}
+form{flex-direction:column}input{width:100%}
+.wisdom{margin:22px auto}
+#quote h1{font-size:11vw}
+}
+@media(prefers-reduced-motion:reduce){*,*:after,*:before{animation:none!important;transition:none!important}}
+
+
+input:focus-visible{outline:1px solid #e8c58b;box-shadow:0 0 24px #dcb67520}
+@media(max-width:360px){nav a{font-size:10.5px}#timeline h1{font-size:11.8vw}}
+</style>
+<body><div class="dust" aria-hidden="true"></div>
 <main id="home">
 <div class="seal">
 <img src="1.webp" alt="Harin Perera seated on his throne">
@@ -30,20 +172,39 @@
 </main>
 <div id="inside" hidden>
 <header><a href="#home" aria-label="Home"><img src="1.webp" alt="">Harin Perera</a>
-<nav class="glass"><a href="#about">About</a><a href="#gallery">Gallery</a></nav></header>
+<nav class="glass"><a href="#about">About</a><a href="#timeline">Timeline</a><a href="#gallery">Gallery</a><a href="#quote">King’s <span>Daily </span>Quote</a><a href="#citizen">Citizenship</a><i></i></nav></header>
 <main id="about" hidden>
 <small>The Kingdom</small><h1>Rajagiriya</h1>
 <div class="map"><iframe title="Map of Rajagiriya, Sri Lanka" loading="lazy" data-url="https://www.google.com/maps?q=Rajagiriya%2C+Sri+Lanka&amp;z=14&amp;output=embed"></iframe>
 <a class="glass" target="_blank" rel="noopener" href="https://maps.app.goo.gl/SPBamck5dXekz8AJ8">Open in Google Maps ↗</a></div>
 <article><img src="0.webp" alt="Harin at his gaming laptop"><div><h2>About Him</h2>
-<p>Harin Perera is the reigning King of Rajagiriya, a professional gamer and, most importantly, leader of the Rajagiria Clan.</p>
+<p>Harin Perera is the reigning King of Rajagiriya, a professional gamer and, most importantly, leader of the Rajagiriya Gang, known in the gaming world as the Rajagiria Clan.</p>
 <p>Every evening, court convenes in voice chat. Harin hears petitions for a rematch, settles disputes over who took the last bit of loot and leads his clan into the next round.</p>
 <p>His first royal decree still stands. Nobody logs off after a loss. On particularly long nights, the palace serves breakfast.</p>
 <a href="#gallery">Explore the Royal Gallery →</a></div></article>
 </main>
 <main id="gallery" hidden><small>Welcome to</small><h1>The Royal Rajagiriyan Gallery<br><em>of Sir Harin Perera</em></h1><div id="grid"></div></main>
+<main id="timeline" hidden>
+<small>1986 &nbsp;—&nbsp; Today</small><h1>The Royal Timeline</h1>
+<div class="tools"><span>Fictional history · ✦ Imagined dates</span><button class="glass" id="all">Expand all</button></div>
+<div id="chapters"></div>
+</main>
+<main id="quote" hidden>
+<small id="today"></small><h1>King’s Daily Quote</h1>
+<div class="wisdom">
+<img src="1.webp" alt="Harin Perera">
+<blockquote></blockquote><div class="sign">Harin Perera</div>
+<button class="glass" id="copy">Copy quote</button>
+<p>New wisdom at midnight in Rajagiriya</p></div></main>
+<main id="citizen" hidden>
+<small>The Royal Registry</small><h1>Citizenship</h1>
+<p>Enter your name to become a citizen of Rajagiriya.</p>
+<form><input aria-label="Name on certificate" type="text" placeholder="Your name" required maxlength="48" autocomplete="off"><button class="glass" type="submit">↓ Download certificate</button></form>
+<canvas width="2400" height="1680" aria-label="Preview of your fictional citizenship certificate"></canvas>
+<p class="note">PNG · 2400 × 1680 &nbsp; · &nbsp; Your name stays on this device.</p>
+</main>
 <footer>This tribute is 100% fictional.</footer></div>
-<dialog aria-label="Royal gallery viewer"><button aria-label="Close" class="glass close">×</button><button aria-label="Previous" class="glass prev">‹</button><img draggable="false" alt=""><button aria-label="Next" class="glass next">›</button><output></output></dialog>
+<dialog aria-label="Royal gallery viewer"><button aria-label="Close" class="glass close">×</button><button aria-label="Previous" class="glass prev">‹</button><div class="stage"><img draggable="false" alt=""></div><a id="save" class="glass" download>↓ Download</a><button class="glass zoom" aria-label="Zoom in">+</button><button aria-label="Next" class="glass next">›</button><output></output></dialog>
 <script>
 const $=s=>document.querySelector(s), motion=()=>!matchMedia('(prefers-reduced-motion: reduce)').matches
 for(let i=0;i<11;i++){
@@ -57,62 +218,388 @@ for(let i=0;i<11;i++){
  }
 }
 const viewer=$('dialog'), photo=$('dialog img')
-function route(){
- const page=['#gallery','#about'].includes(location.hash)?location.hash:'#home'
- if(viewer.open)viewer.close()
- $('#inside').hidden=page==='#home'
- document.querySelectorAll('main').forEach(el=>el.hidden=el!==$(page))
- document.querySelectorAll('nav a').forEach(a=>a.hash===page?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))
- if(page==='#about'&&!$('iframe').src)$('iframe').src=$('iframe').dataset.url
- window.scrollTo(0,0)
-}
-window.onhashchange=route
-route()
 const titles=['Night shift','On the throne','Off duty','The white suit','A day by the sea','Official portrait','The clan','Streets of the kingdom','The pink jacket','Beach selfie','A royal laugh','On the shore','The skyline','Server room','Album cover','In uniform','At Rockstar Games','The council']
 const order=[1,8,0,6,10,3,13,2,17,4,9,11,12,14,15,7,16,5]
-let current,start
+const tabs=[...document.querySelectorAll('nav a')]
+const lens=$('nav i')
+function positionLens(){
+ const a=$('nav [aria-current]')
+ if(!a)return
+ lens.style.width=a.offsetWidth+'px'
+ lens.style.transform='translateX('+a.offsetLeft+'px)'
+}
+function route(){
+ const active=tabs.find(a=>a.hash===location.hash)
+ const page=active?active.hash:'#home'
+ if(viewer.open)viewer.close()
+ $('#inside').hidden=!active
+ document.querySelectorAll('main').forEach(el=>el.hidden=el!==$(page))
+ tabs.forEach(a=>a===active?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))
+ positionLens()
+ lens.classList.remove('flow')
+ void lens.offsetWidth
+ lens.classList.add('flow')
+ if(page==='#about'&&!$('iframe').src)$('iframe').src=$('iframe').dataset.url
+ if(page==='#gallery')discover()
+ window.scrollTo(0,0)
+ requestAnimationFrame(progress)
+}
+window.onhashchange=route
+new ResizeObserver(positionLens).observe($('nav'))
+for(let i=0;i<Math.min(100,innerWidth/10);i++){
+ const p=document.createElement('i')
+ p.style.cssText='left:'+Math.random()*100+'%;top:'+Math.random()*115+'%;animation-duration:'+(12+Math.random()*21)+'s;animation-delay:-'+Math.random()*32+'s;scale:'+(Math.random()*.75+.32)
+ $('.dust').append(p)
+}
+const historyItems=[
+['1986','A boy from Rajagiriya','Harin Perera was born in Rajagiriya in 1986. Even as a child, he wanted to lead. Give him a patch of ground and four friends, and by sundown he had two teams, a fixture list and a plan for the final.'],
+['1992 – 2004 ✦','Royal College','At Royal College in Sri Lanka, Harin learned how to get a room full of opinions moving in the same direction. His favourite part of any team game was picking the sides so even the newest player had a chance.'],
+['2002','The youngest recruit','At sixteen, while still at school, Harin joined the Rajagiriya Gang in the year following the September 11 attacks. He took the jobs nobody wanted, stayed late to help new recruits and earned the trust of players twice his age.'],
+['2005 – 2008 ✦','Nugegoda Gaming School','After Royal College, Harin enrolled at Nugegoda Gaming School. He spent his evenings replaying close defeats, trying to find the one call that could have changed the result. He graduated in 2008.'],
+['2009 – 2011 ✦','A life together','A year after graduation, Harin met his future wife. The two married in 2011. Her name remains private, and the royal chronicler has been asked to put the pen down here.'],
+['2012','Becoming a father','Harin welcomed his first child in 2012. For the first time in clan history, the evening session had a firm finish time.'],
+['2013','Deputy Leader','Eleven years of showing up early, staying late and taking responsibility for hard losses earned Harin the position of Deputy Leader. His first change was to pair every new recruit with a veteran.'],
+['2015 & 2017 ✦','A family of five','Two more children joined the family, bringing the total to three. The two younger children remain anonymous. At home, the Deputy Leader was now outnumbered.'],
+['2018 – Today','The King of Rajagiriya','In 2018, Harin became Leader of the Rajagiriya Gang. The gamers who had watched him rise through the ranks gave him a title of their own, the King of Rajagiriya. He remains their devoted leader today, still making time for the newest voice in the lobby.']
+]
+const chapters=$('#chapters')
+function expand(b,on){
+ b.setAttribute('aria-expanded',on)
+ b.nextElementSibling.setAttribute('aria-hidden',!on)
+ $('#all').textContent=$('.chapter [aria-expanded=false]')?'Expand all':'Collapse all'
+}
+historyItems.forEach(([year,title,story],i)=>{
+ const row=document.createElement('section')
+ row.className='chapter'
+ row.innerHTML='<button aria-controls="story'+i+'" aria-expanded="false"><b>'+year+'</b><span>'+title+'</span></button><div class="fold" id="story'+i+'" aria-hidden="true"><div><p>'+story+'</p></div></div>'
+ chapters.append(row)
+ const b=row.firstElementChild
+ b.onclick=()=>expand(b,b.getAttribute('aria-expanded')!=='true')
+})
+expand($('.chapter button'),true)
+$('#all').onclick=()=>{
+ const on=!!$('.chapter [aria-expanded=false]')
+ chapters.querySelectorAll('button').forEach(b=>expand(b,on))
+}
+function progress(){
+ if($('#timeline').hidden)return
+ const y=innerHeight*.69
+ chapters.style.setProperty('--fill',Math.max(0,y-chapters.getBoundingClientRect().top)+'px')
+ for(const row of chapters.children)row.classList.toggle('lit',row.getBoundingClientRect().top+40<y)
+}
+new ResizeObserver(progress).observe(chapters)
+addEventListener('scroll',progress,{passive:true})
+addEventListener('resize',progress)
+const quotes=`In Rajagiriya, the last slice of pizza belongs to whoever revived the squad.
+A good captain knows every shortcut through Rajagiriya. A great one waits for the slowest teammate.
+If you can cross Rajagiriya at rush hour, you can dodge a sniper.
+The first rule of the royal lobby is to check whether Mum needs the Wi-Fi.
+A crown gives you no extra armour. Take cover.
+I learned patience at the Rajagiriya junction. Matchmaking taught me the rest.
+A victory screen lasts ten seconds. The clip of you missing that jump will outlive the kingdom.
+When the squad goes quiet, check the plan. When I go quiet, check my ping.
+The best loot in Rajagiriya is a friend who says, ‘I’ve got time for one more.’
+Do not blame the mouse until you have removed the biscuit crumbs.
+Every champion in Rajagiriya was once somebody’s easiest elimination.
+A royal pardon is available for friendly fire. The second grenade requires a hearing.
+The kingdom has four borders and one working charger. Guard it well.
+If your plan needs perfect aim from all five players, write another plan.
+Never mistake the loudest voice in the clan for the one who saw the enemy.
+My throne is comfortable. My gaming chair has better lumbar support.
+A tuk-tuk driver in Rajagiriya taught me more about flanking than any tutorial.
+Save your ultimate for the fight. You cannot take it home to Rajagiriya.
+Tea first. Ranked second. Apologies to the squad third.
+The map is free to look at. I checked with the royal treasury.
+I would trade a hundred headshots for one teammate who calls out the stairs.
+Even the King of Rajagiriya has to start at level one.
+The enemy can hear your footsteps. So can the entire palace when you lose.
+If you have time to type ‘easy’, you have time to type ‘good game’.
+A headset is a small crown that comes with responsibilities.
+The fastest route to the throne is to play support when nobody volunteers.
+Never challenge a Rajagiriya kid who brings their own keyboard.
+You can respawn in ten seconds. Your teammate may remember what you said for years.
+The palace gates close at midnight. The lobby has made no such promise.
+Before you buy a better monitor, try looking at the minimap.
+The clan remembers who stayed for the rematch after a twelve-round defeat.
+One does not simply pause an online match. I have issued three decrees and tried.
+The royal archives contain every victory and a suspicious gap where my first tournament should be.
+Rajagiriya was built one brick at a time. Try that before asking for creative mode.
+If a teammate drops their best weapon for you, remember them when the score is tied.
+My most loyal subject is the little warning that says my battery is low.
+A good raid begins with a plan and ends with someone asking where the king went.
+When the power comes back in Rajagiriya, invite the disconnected player first.
+A proper royal banquet is kottu after a comeback nobody expected.
+Some nights the finest thing you can do for your rank is go to bed.
+If all roads lead to Rajagiriya, why are three of you at the wrong objective?
+The royal armoury has a thousand swords. I still lose to a frying pan.
+Never spend the clan treasury on a skin before checking how it looks in daylight.
+I have seen the future of Rajagiriya. It has fibre and very little packet loss.
+When a new player asks an old question, remember who answered it for you.
+A quiet ‘behind you’ has saved more kings than a thousand battle cries.
+A royal escort means walking beside the payload. Please walk beside the payload.
+The hardest boss in Rajagiriya is finding a night when all five friends are free.
+A good leader takes the blame for a bad call and gives the squad credit for a good one.
+At the end of the night, leave the lobby a place your friends want to return to.`.split('\n')
+// A shared, seeded shuffle for each block of 50 Sri Lankan days.
+function shuffle(block){
+ const deck=quotes.slice()
+ let seed=(block+1)*19349663
+ for(let i=deck.length-1;i>0;i--){
+  seed=(Math.imul(1664525,seed)+1013904223)>>>0
+  const j=Math.floor(seed/4294967296*(i+1))
+  ;[deck[i],deck[j]]=[deck[j],deck[i]]
+ }
+ return deck
+}
+let lastDay
+function daily(){
+ const now=new Date(),day=Math.floor((+now+19800000)/86400000)
+ if(day===lastDay)return
+ lastDay=day
+ const block=Math.floor(day/quotes.length),deck=shuffle(block)
+ if(deck[0]===shuffle(block-1).at(-1))[deck[0],deck[1]]=[deck[1],deck[0]]
+ $('#today').textContent=now.toLocaleDateString('en-GB',{timeZone:'Asia/Colombo',day:'numeric',month:'long',year:'numeric'})
+ $('blockquote').textContent='“'+deck[day%deck.length]+'”'
+ draw()
+}
+$('#copy').onclick=async()=>{
+ try{await navigator.clipboard.writeText($('blockquote').textContent+' — Harin Perera');$('#copy').textContent='Copied ✓'}
+ catch{const r=document.createRange();r.selectNodeContents($('blockquote'));getSelection().removeAllRanges();getSelection().addRange(r);$('#copy').textContent='Select Copy'}
+ setTimeout(()=>$('#copy').textContent='Copy quote',2000)
+}
+
+const canvas=$('canvas'),ctx=canvas.getContext('2d'),field=$('input')
+function draw(){
+ const c=ctx
+ const gold=c.createLinearGradient(0,0,2400,680)
+ ;['#a0743c','#ffe7a7','#bc8d52','#ffebbc','#ad8147'].forEach((color,i)=>gold.addColorStop(i/4,color))
+ const bg=c.createRadialGradient(1200,620,0,1200,700,1440)
+ bg.addColorStop(0,'#23211d');bg.addColorStop(1,'#08090b')
+ c.fillStyle=bg;c.fillRect(0,0,2400,1680)
+ c.strokeStyle=gold
+ function line(x,y,X,Y,w=2){
+  c.lineWidth=w;c.beginPath();c.moveTo(x,y);c.lineTo(X,Y);c.stroke()
+ }
+ function label(value,x,y,size,face='Royal,Georgia,serif',color=gold,max=2000,spacing=0){
+  c.fillStyle=color;c.font=size+'px '+face;c.textAlign='center'
+  c.letterSpacing=spacing+'px'
+  if(c.measureText(value).width>max)c.font=Math.floor(size*max/c.measureText(value).width)+'px '+face
+  c.fillText(value,x,y,max);c.letterSpacing='0px'
+ }
+ function crown(x,y,s){
+  c.save();c.translate(x,y);c.scale(s,s);c.fillStyle=gold
+  c.fill(new Path2D('M-72 -30 Q-22 28 0 -64 Q22 28 72 -30 L54 30 Q0 22 -54 30 Z M-54 38 Q0 30 54 38 L54 48 Q0 40 -54 48 Z'))
+  for(const a of [-74,0,74]){c.beginPath();c.arc(a,a?-35:-70,7,0,Math.PI*2);c.fill()}
+  c.restore()
+ }
+ for(const n of [40,55,91,98]){
+  c.lineWidth=n===55?6:2;c.strokeRect(n,n,2400-2*n,1680-2*n)
+ }
+ for(let k=0;k<4;k++){
+  c.save();c.translate(k%2?2400:0,k>1?1680:0);c.scale(k%2?-1:1,k>1?-1:1)
+  c.lineWidth=3
+  c.stroke(new Path2D('M75 420L75 200Q75 75 200 75L420 75 M115 350Q115 115 350 115 M155 115C355 115 115 355 115 155 M145 145Q320 145 145 320Q200 145 145 145'))
+  c.translate(100,100);c.rotate(Math.PI/4);c.fillStyle=gold;c.fillRect(-20,-20,40,40)
+  c.restore()
+ }
+ crown(1200,220,1)
+ line(570,219,1050,219);line(1350,219,1830,219)
+ label('KINGDOM OF RAJAGIRIYA',1200,360,40,'Arial',gold,1700,14)
+ label('Certificate of Citizenship',1200,580,163,'Royal,Georgia,serif','#fff3d9')
+ label('BY ROYAL DECREE',1200,714,32,'Arial',gold,1800,10)
+ label(field.value.trim()||'Your Name',1200,930,165,'Royal,Georgia,serif',gold,1940)
+ line(330,990,2070,990)
+ label('is hereby declared a citizen of Rajagiriya',1200,1098,76,'Royal,Georgia,serif','#fff4df')
+ label('and welcomed into the kingdom by His Majesty, Harin Perera.',1200,1173,53,'Royal,Georgia,serif','#e8dfce')
+ c.save();c.translate(1200,1360)
+ for(let i=0;i<72;i++){
+  c.rotate(Math.PI/36);c.lineWidth=1.8;c.beginPath();c.ellipse(0,0,151,109,0,0,Math.PI*2);c.stroke()
+ }
+ c.beginPath();c.arc(0,0,100,0,Math.PI*2);c.stroke()
+ c.restore()
+ crown(1200,1365,.84)
+ label($('#today').textContent,575,1368,58)
+ label('Harin Perera',1825,1368,75)
+ for(const x of [575,1825])line(x-305,1402,x+305,1402)
+ label('ISSUED IN RAJAGIRIYA',575,1463,24,'Arial',gold,620,6)
+ label('KING OF RAJAGIRIYA',1825,1463,24,'Arial',gold,620,6)
+ label('FICTIONAL KEEPSAKE   •   NO LEGAL STATUS',1200,1564,20,'Arial','#c3af88',1800,5)
+}
+field.oninput=()=>{field.setCustomValidity('');draw()}
+$('form').onsubmit=async e=>{
+ e.preventDefault()
+ if(!field.value.trim()){field.setCustomValidity('Please enter a name.');field.reportValidity();return}
+ await document.fonts.ready
+ draw()
+ const a=document.createElement('a')
+ a.href=canvas.toDataURL('image/png')
+ a.download='Rajagiriya-Citizenship.png'
+ document.body.append(a);a.click();a.remove()
+}
+daily()
+document.fonts.load('80px Royal').then(draw,draw)
+setInterval(daily,1000)
+document.addEventListener('visibilitychange',daily)
+
+function thumbnail(id,i){
+ const b=document.createElement('button'),img=new Image()
+ img.loading='lazy';img.src=id+'.webp';img.alt=titles[id]||'Royal photograph '+id
+ b.append(img);b.onclick=()=>show(i)
+ $('#grid').append(b)
+}
+order.forEach(thumbnail)
+let scanning=false,nextFile=18
+async function discover(){
+ if(scanning)return
+ scanning=true
+ try{
+  while(!$('#gallery').hidden){
+   const url=nextFile+'.webp'
+   if(location.protocol==='file:'){
+    const probe=new Image();probe.src=url;await probe.decode()
+   }else{
+    const result=await fetch(url,{method:'HEAD',cache:'no-cache'})
+    if(!result.ok||result.headers.get('content-type')?.includes('text/html'))break
+   }
+   thumbnail(nextFile,order.length)
+   order.push(nextFile++)
+   if(viewer.open)count()
+  }
+ }catch{}finally{scanning=false}
+}
+const stage=$('.stage'),points=new Map()
+let current=0,z=1,x=0,y=0,start,pinch,tapped,travel
+const clamp=(n,max)=>Math.max(-max,Math.min(max,n))
+const neighbor=new Image()
+neighbor.alt=''
+neighbor.hidden=true
+neighbor.style.position='absolute'
+neighbor.style.inset='0'
+neighbor.style.margin='auto'
+stage.append(neighbor)
+function trackSwipe(){
+ if(!motion()||z>1||Math.abs(x)<3||Math.abs(y)>Math.abs(x)){neighbor.hidden=true;return}
+ const dir=-Math.sign(x)
+ const id=order[(current+dir+order.length)%order.length]
+ if(neighbor.dataset.id!==String(id)){
+  neighbor.dataset.id=id
+  neighbor.src=id+'.webp'
+ }
+ neighbor.hidden=false
+ neighbor.style.transform='translate3d('+(x+dir*(stage.clientWidth+14))+'px,0,0)'
+}
+function paint(animate=false){
+ neighbor.hidden=true
+ const before=photo.style.transform||'none'
+ photo.style.transform='translate3d('+x+'px,'+y+'px,0) scale('+z+')'
+ if(animate&&motion())photo.animate([{transform:before},{transform:photo.style.transform}],{duration:330,easing:'cubic-bezier(.18,.86,.23,1)'})
+ $('.zoom').textContent=z>1?'−':'+'
+ $('.zoom').setAttribute('aria-label',z>1?'Reset zoom':'Zoom in')
+}
+function bound(){
+ const w=photo.naturalWidth,h=photo.naturalHeight
+ if(!w||z<=1){x=y=0;return}
+ const fit=Math.min(photo.clientWidth/w,photo.clientHeight/h)
+ x=clamp(x,Math.max(0,(w*fit*z-stage.clientWidth)/2))
+ y=clamp(y,Math.max(0,(h*fit*z-stage.clientHeight)/2))
+}
+function zoom(target,cx=0,cy=0,animate=true){
+ const v=Math.max(1,Math.min(6,target))
+ x=cx-(cx-x)*v/z;y=cy-(cy-y)*v/z;z=v
+ bound();paint(animate)
+}
+function count(){$('output').textContent=(current+1)+' / '+order.length}
 function show(i,direction=0){
+ const slide=direction&&motion()&&!neighbor.hidden&&Number(neighbor.dataset.id)===order[(i+order.length)%order.length]
+ const entry=slide?neighbor.style.transform:'translateX('+direction*115+'px) scale(.94)'
+ if(slide){
+  const outgoing=photo.cloneNode()
+  outgoing.style.cssText='position:absolute;inset:0;margin:auto'
+  stage.append(outgoing)
+  const exit=outgoing.animate([{transform:photo.style.transform},{transform:'translateX('+(-direction*(stage.clientWidth+14))+'px)'}],{duration:340,easing:'cubic-bezier(.2,.8,.2,1)'})
+  exit.onfinish=()=>outgoing.remove()
+ }
+ points.clear();tapped=null
  current=(i+order.length)%order.length
  const id=order[current]
- photo.src=''+id+'.webp'
- photo.alt=titles[id]
- $('output').textContent=(current+1)+' / '+order.length
+ photo.src=id+'.webp'
+ photo.alt=titles[id]||'Royal photograph '+id
+ $('#save').href=photo.src
+ $('#save').download=id+'.webp'
+ count()
  if(!viewer.open)viewer.showModal()
- if(motion())photo.animate([{transform:'translateX('+direction*80+'px) scale(.96)',opacity:.5},{transform:'none',opacity:1}],{duration:350,easing:'cubic-bezier(.2,.8,.2,1)'})
+ z=1;x=y=0;paint()
+ if(motion()){
+  const prev=travel
+  travel=photo.animate([{transform:entry,opacity:slide?1:.35},{transform:'none',opacity:1}],{duration:340,easing:'cubic-bezier(.2,.8,.2,1)'})
+  prev?.cancel()
+ }
 }
-order.forEach((id,i)=>{
- const b=document.createElement('button')
- b.innerHTML='<img loading="lazy" src="'+id+'.webp" alt="'+titles[id]+'">'
- b.onclick=()=>show(i)
- $('#grid').append(b)
-})
 $('.close').onclick=()=>viewer.close()
 $('.next').onclick=()=>show(current+1,1)
 $('.prev').onclick=()=>show(current-1,-1)
+$('.zoom').onclick=()=>zoom(z>1?1:2.5)
 viewer.onkeydown=e=>{
  if(e.key==='ArrowRight')$('.next').click()
  if(e.key==='ArrowLeft')$('.prev').click()
+ if(e.key==='+'||e.key==='=')zoom(z*1.5)
+ if(e.key==='-')zoom(z/1.5)
 }
-viewer.onpointerdown=e=>{
- if(e.target.closest('button')||!e.isPrimary){start=null;return}
- start=e
- viewer.setPointerCapture(e.pointerId)
+function pair(){
+ const [a,b]=points.values()
+ return {cx:(a.x+b.x-stage.clientWidth)/2,cy:(a.y+b.y-stage.clientHeight)/2,d:Math.max(1,Math.hypot(a.x-b.x,a.y-b.y))}
 }
-viewer.onpointermove=e=>{
- if(!start||!motion())return
- photo.style.transform='translate('+(e.clientX-start.clientX)*.85+'px,'+(e.clientY-start.clientY)*.6+'px)'
+stage.onpointerdown=e=>{
+ if(points.size>=2||e.button!==0)return
+ photo.getAnimations().forEach(a=>a.cancel())
+ stage.setPointerCapture(e.pointerId)
+ points.set(e.pointerId,e)
+ if(points.size===2){pinch={...pair(),x,y,z};tapped=null}
+ else start={px:e.x,py:e.y,x,y,t:performance.now()}
 }
-viewer.onpointerup=e=>{
- if(!start)return
- const dx=e.clientX-start.clientX,dy=e.clientY-start.clientY
- start=null
- const before=photo.style.transform
- photo.style.transform=''
- if(Math.abs(dy)>Math.abs(dx)&&dy>70)viewer.close()
- else if(Math.abs(dx)>45)show(current-Math.sign(dx),-Math.sign(dx))
- else if(before&&motion())photo.animate([{transform:before},{transform:'none'}],{duration:220})
+stage.onpointermove=e=>{
+ if(!points.has(e.pointerId))return
+ points.set(e.pointerId,e)
+ if(points.size===2){
+  const q=pair()
+  z=Math.min(6,Math.max(1,pinch.z*q.d/pinch.d))
+  x=q.cx-(pinch.cx-pinch.x)*z/pinch.z
+  y=q.cy-(pinch.cy-pinch.y)*z/pinch.z
+  bound()
+ }else if(z>1){
+  x=start.x+e.x-start.px;y=start.y+e.y-start.py;bound()
+ }else if(!start.rest){
+  x=e.x-start.px;y=(e.y-start.py)*.68;if(Math.abs(x)>Math.abs(y))y*=.12
+ }
+ paint();trackSwipe()
 }
-viewer.onpointercancel=viewer.onclose=()=>{start=null;photo.style.transform=''}
+function release(e){
+ if(!points.delete(e.pointerId))return
+ if(points.size){
+  const [a]=points.values()
+  start={px:a.x,py:a.y,x,y,rest:true}
+  return
+ }
+ if(z>1.001&&start.rest){bound();paint(true);return}
+ const dx=e.x-start.px,dy=e.y-start.py,elapsed=performance.now()-start.t
+ if(e.type==='pointerup'&&!start.rest){
+  if(Math.hypot(dx,dy)<10&&elapsed<300){
+   if(tapped&&performance.now()-tapped.t<330&&Math.hypot(e.x-tapped.x,e.y-tapped.y)<36){
+    tapped=null;zoom(z>1?1:2.75,e.x-stage.clientWidth/2,e.y-stage.clientHeight/2);return
+   }
+   tapped={t:performance.now(),x:e.x,y:e.y}
+  }else if(z===1){
+   if(Math.abs(dy)>Math.abs(dx)&&dy>72){viewer.close();return}
+   if(Math.abs(dx)>Math.abs(dy)&&Math.abs(dx)>(elapsed<230?30:58)){show(current-Math.sign(dx),-Math.sign(dx));return}
+  }
+ }
+ bound();paint(true)
+}
+stage.onpointerup=stage.onpointercancel=release
+viewer.onclose=()=>{points.clear();tapped=null}
+stage.onwheel=e=>{e.preventDefault();zoom(z*Math.exp(-e.deltaY*.002),e.clientX-stage.clientWidth/2,e.clientY-stage.clientHeight/2,false)}
+addEventListener('resize',()=>{if(viewer.open){bound();paint()}})
 
 
+route()
 </script></body></html>
